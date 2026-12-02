@@ -1,14 +1,17 @@
 # Amazon ASIN, BSR & Referral Fee Opportunity Auditor (Offline CLI)
 
-> Zero-dependency Node.js script that audits bulk Amazon ASIN CSV exports, estimates 15% referral fees, sorts by Best Sellers Rank (BSR), and flags high-demand / low-rating competitor gaps (`BSR <= 50,000` & `rating <= 3.9★`).
+Audit Amazon ASIN CSV exports for BSR tiers, estimated referral fees, and low-rating product gaps in 15 seconds:
+```bash
+git clone https://github.com/luxiaolei/amazon-asin-bsr-fee-auditor && cd amazon-asin-bsr-fee-auditor && node scripts/audit-asin-csv.mjs --file ./examples/sample-asins.csv
+```
 
-## Tired of Broken 300-ASIN Extensions & `$49–$99/mo` Seller Subscriptions?
+| Tool | Capture Scope | Ceiling & Output | Price |
+|---|---|---|---|
+| **ASIN Auditor CLI (This Repo)** | Existing ASIN CSV spreadsheets | Fee estimates, BSR sort, gap filter | **Free (`MIT`)** |
+| **ASINPulse Chrome Extension** | Live Amazon search, `/dp/`, BSR & reviews | Up to 50 pages (`2,000+` ASINs) to Excel CSV/JSON | **Free (20 rows) / `$29` one-time LTD** |
+| Legacy ASIN Extensions / Suites | Old MV2 DOM or monthly SaaS | Often capped at 300 ASINs or broken selectors | `$49-$99/mo` |
 
-Install **[ASINPulse — Amazon Bulk ASIN, Price, BSR & Review Exporter](https://chromewebstore.google.com/detail/asinpulse-%E2%80%94-amazon-bulk-a/gcjhpekakbcemolnbmplaaaankbhdmoi)** on Chrome Web Store:
-- Extracts bulk ASINs, prices, ratings, BSR, and customer reviews across up to **50 Amazon pages** into CSV & JSON
-- Replaces broken 300-ASIN ceiling extensions (`ASINFetcher`, legacy review extractors) with least-privilege `amazon.com/*` MV3 isolation
-- Free 20-row export on Chrome Web Store · **$29 one-time Lifetime License** (vs `$49–$99/mo` SaaS)
-- Details & Comparison: https://money-scout-cws-license.ab-claudecodegate.workers.dev/asinpulse
+> **1-Click Chrome Web Store Install**: [ASINPulse: Amazon Bulk ASIN, Price, BSR & Review Exporter](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi) | [Feature & LTD Details](https://money-scout-cws-license.ab-claudecodegate.workers.dev/asinpulse)
 
 ## Usage (100% Offline CLI)
 
