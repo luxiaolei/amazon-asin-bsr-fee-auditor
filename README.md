@@ -1,6 +1,10 @@
 # Amazon ASIN, BSR & Referral Fee Opportunity Auditor (Offline CLI)
 
-Don't want CLI setup? 1-click install on Chrome Web Store (first **20 records free every run**, zero `<all_urls>`): **[ASINPulse on Chrome Web Store](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi)** | **[Features & Pricing ($0 Free / $29 LTD)](https://tools.intellifin.org/asinpulse)**
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi"><img src="./assets/asinpulse_preview.png" alt="ASINPulse Chrome Web Store Extension" width="760" /></a>
+</p>
+
+Don't want CLI setup? 1-click install on Chrome Web Store (first **20 records free every run**, breaks the 300-ASIN limit up to **2,000+ ASINs** across 50 pages): **[Install ASINPulse on Chrome Web Store](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi)** | **[Features & `$29` Lifetime Deal](https://tools.intellifin.org/asinpulse)**
 
 Audit Amazon ASIN CSV exports for BSR tiers, estimated referral fees, and low-rating product gaps in 15 seconds:
 ```bash
