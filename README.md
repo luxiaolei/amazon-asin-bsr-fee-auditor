@@ -1,5 +1,7 @@
 # Amazon ASIN, BSR & Referral Fee Opportunity Auditor (Offline CLI)
 
+> Prefer 1-click browser ASIN/BSR/review export without a $49-$99/mo SaaS subscription or credit-card trial? Free 20 rows/run on [Chrome Web Store](https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi), or $29 one-time LTD (3 devices) at https://tools.intellifin.org/asinpulse
+
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/gcjhpekakbcemolnbmplaaaankbhdmoi"><img src="./assets/asinpulse_preview.png" alt="ASINPulse Chrome Web Store Extension" width="760" /></a>
 </p>
